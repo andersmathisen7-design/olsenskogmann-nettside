@@ -35,11 +35,11 @@ BASE_AREA = "Tveita"
 POSTCODE = "0669"
 CITY = "Oslo"
 
-# Mittanbud: sjekket på profilen 24.10.2026 (org.nr. 835 391 752, 0669 Oslo): 42 vurderinger. Snitt 4,9 (Olsen 20.11.2026).
+# Mittanbud: sjekket på profilen 23.11.2026: 45 vurderinger, snitt 4,9 (org.nr. og 0669 Oslo sjekket 24.10.2026).
 # Google: 5 av 5 (Olsen 20.11.2026).
 GOOGLE_RATING = "5"
 MITTANBUD_RATING = "4,9"
-MITTANBUD_COUNT = 42
+MITTANBUD_COUNT = 45
 MITTANBUD_URL = "https://mittanbud.no/bedrift/9242603"
 
 # Profiler på andre nettsteder. Brukes i sameAs og i llms.txt, så Google og KI-søk ser at det er samme firma.
@@ -144,9 +144,34 @@ STEPS = _INNHOLD["STEPS"]
 ABOUT = _INNHOLD["ABOUT"]
 AREAS = _INNHOLD["AREAS"]
 REVIEWS = _INNHOLD["REVIEWS"]
+# Tjenestene som vises i menyen, på forsiden, i skjemaet og nederst (Olsen 23.–24.11.2026: bare seks).
+# Løvrydding og hekk og trær står videre som undersider av Hage («main»: false), fordi artiklene og fastprisen peker dit.
+MAIN_SERVICES = [s for s in SERVICES if s.get("main", True)]
 
 # Sider som er tatt bort, med videresending til forsiden (build.py: page_redirect).
-REMOVED_PAGES = ["borettslag"]
+# Olsen 23.11.2026: snømåking og drenering er tatt bort, og videresender til tjenestene på forsiden.
+# Olsen 24.11.2026: «Stein og hage» er tatt bort (Hage dekker den).
+REMOVED_PAGES = ["borettslag", "snomaking", "drenering", "stein-og-hage"]
+
+# Sesong (Anders 23.11.2026: om vinteren er det andre tjenester som skal fram). Månedene folk søker mest etter tjenesten.
+# Forsiden viser tjenestene i sesong først, så de som går hele året, så resten; ellers Olsens rekkefølge i SERVICES.
+# Ingen sesongtilbud øverst (Olsen 23.11.2026), bare rekkefølgen på kortene. Siden bygges på nytt den 1. hver måned.
+# Tjenester som ikke står her, går hele året (snekker, betong og mur, sveising, riving).
+SEASONS = {
+    "beskjaering-og-trefelling": [11, 12, 1, 2, 3],  # felling og beskjæring av epletrær utenom hekketiden (1.4–1.8)
+    "lovrydding": [9, 10, 11],
+    "hagearbeid": [4, 5, 6, 7, 8, 9, 10],
+    "rens-av-stein": [4, 5, 6, 8, 9],
+}
+
+
+def by_season(services, month=None):
+    """Tjenestene i sesong først, så hele året, så utenfor sesong. Stabil: ellers samme rekkefølge som før."""
+    m = month or TODAY.month
+    def rank(s):
+        months = SEASONS.get(s["slug"])
+        return 1 if not months else (0 if m in months else 2)
+    return sorted(services, key=rank)
 
 
 # ---------------------------------------------------------------------------

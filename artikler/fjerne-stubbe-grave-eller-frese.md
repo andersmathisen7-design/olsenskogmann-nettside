@@ -49,7 +49,7 @@ Mange større trær i Oslo og Lørenskog er vernet. Sjekk før du feller, ellers
 
 ## Vi graver og freser
 
-Vi fjerner stubber både med hele roten og med fres, og kjører alltid bort alt. Ofte tar vi stubben i samme runde som vi feller treet eller klipper hekken. Pris: {{timepris}} Send et bilde av stubben på SMS, så får du pris før vi starter. Se [hekk og trær](/beskjaering-og-trefelling/) og [stein og hage](/stein-og-hage/) hvis det skal legges stein der stubben sto.
+Vi fjerner stubber både med hele roten og med fres, og kjører alltid bort alt. Ofte tar vi stubben i samme runde som vi feller treet eller klipper hekken. Pris: {{timepris}} Send et bilde av stubben på SMS, så får du pris før vi starter. Se [hekk og trær](/beskjaering-og-trefelling/) og [hagearbeid](/hagearbeid/). Lurer du på når treet bør felles, les [når det er best å felle trær og beskjære](/artikler/felle-traer-og-beskjaere-om-vinteren/).
 
 Vi tar oppdrag i [Alna](/hagearbeid-alna/), [Østensjø](/hagearbeid-ostensjo/), [Nordstrand](/hagearbeid-nordstrand/), [Søndre Nordstrand](/hagearbeid-sondre-nordstrand/), [Stovner](/hagearbeid-stovner/), [Lørenskog](/hagearbeid-lorenskog/) og [Oslo sentrum](/hagearbeid-oslo-sentrum/).
 
