@@ -9,7 +9,7 @@ faq: Hvor mange eneboliger er det i Oslo? || 28 165 i 2025, ifølge Oslo kommune
 faq: Hvilken bydel har flest småhus? || Nordstrand, med 13 733 småhus. Det er 59,7 prosent av boligene i bydelen.
 faq: Hvilken bydel har flest rekkehus? || Søndre Nordstrand, med 4 672 rekkehus og kjedehus. Nordstrand (4 626) og Østensjø (4 362) følger rett etter.
 ---
-De fleste i Oslo bor i blokk. Men nesten hver fjerde bolig er et småhus med egen hage eller felles uteareal. Det er der det blir løv å rake, hekk å klippe og terrasser å vedlikeholde. Vi har talt opp hvor de ligger.
+De fleste i Oslo bor i blokk. Men nesten hver fjerde bolig er et småhus med egen hage eller felles uteareal. Det er der det blir løv å rake, hekk å klippe og terrasser å vedlikeholde. Skal du bygge ny terrasse, les [om du må søke](/artikler/bygge-terrasse-ma-du-soke/). Vi har talt opp hvor de ligger.
 
 ## Småhus per bydel i 2025
 
