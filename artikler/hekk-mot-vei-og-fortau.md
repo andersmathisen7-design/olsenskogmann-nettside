@@ -31,7 +31,7 @@ Det gjelder særlig tre ting:
 | Avstand fra asfaltkant | Ikke oppgitt | 1,5 meter der det ikke er satt grense- eller gjerdelinje |
 | Hvis du ikke klipper | Kommunen kan sende brev, og klippe selv | Kommunen klipper med maskin |
 
-Reguleringsplanen for eiendommen kan ha strengere krav, for eksempel en egen frisiktsone ved avkjørselen. Sjekk planen hvis du er usikker.
+Reguleringsplanen for eiendommen kan ha strengere krav, for eksempel en egen frisiktsone ved avkjørselen. Sjekk planen hvis du er usikker. Vil du heller ha gjerde mot veien, les [gjerde og levegg: må du søke?](/artikler/gjerde-og-levegg-ma-du-soke/)
 
 > **Riks- og fylkesvei?** Lørenskog kommune skriver at Statens vegvesen eller fylkeskommunen har ansvaret for kantklippen langs riks- og fylkesveier. Men hekken på din side av grensen er fortsatt din.
 
