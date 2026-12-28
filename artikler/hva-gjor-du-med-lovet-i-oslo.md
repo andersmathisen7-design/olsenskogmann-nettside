@@ -2,7 +2,7 @@
 title: Hva gjør du med løvet i Oslo?
 description: Slik blir du kvitt løvet i Oslo: gratis levering av inntil 3 m³ hageavfall med GjenbruksID, regler for sekker, og hva det koster over 3 m³.
 date: 2026-10-17
-updated: 2026-11-09
+updated: 2026-12-21
 order: 1
 tjeneste: lovrydding
 kort: Bor du i Oslo, kan du levere inntil 3 m³ rent hageavfall, blant annet løv, gratis på kommunens hageavfallsmottak. Du viser GjenbruksID, og leveringen teller ikke mot de 20 gratis leveringene. Svarte og fargede sekker blir avvist, så løvet må være løst eller i klare sekker. Over 3 m³ koster det 295 kr per m³.
@@ -39,7 +39,7 @@ Lørenskog hører til ROAF, ikke Oslo kommune, og der er levering av hageavfall 
 
 ## Andre muligheter
 
-- **Kompost i egen hage.** Løv brytes ned til god jord, men det går sakte. Bland gjerne inn gress eller kjøkkenavfall.
+- **Kompost i egen hage.** Løv brytes ned til god jord, men det går sakte. Bland gjerne inn gress eller kjøkkenavfall. Fremmede arter, som parkslirekne og rynkerose, skal ikke i komposten. Les [fremmede arter i hagen](/artikler/fremmede-arter-i-hagen/).
 - **La litt ligge i bedene.** Et tynt lag løv i bedene beskytter jorda gjennom vinteren. Men plenen bør ryddes, for løv som blir liggende på plenen under snøen gir døde flekker og mose til våren.
 - **Få det hentet.** Vil du slippe raking, hengerleie og kjøring, kan du få løvet ryddet og kjørt bort. Vi rydder løv i [Alna](/hagearbeid-alna/), [Østensjø](/hagearbeid-ostensjo/), [Nordstrand](/hagearbeid-nordstrand/), [Søndre Nordstrand](/hagearbeid-sondre-nordstrand/), [Stovner](/hagearbeid-stovner/), [Lørenskog](/hagearbeid-lorenskog/) og [Oslo sentrum](/hagearbeid-oslo-sentrum/).
 
