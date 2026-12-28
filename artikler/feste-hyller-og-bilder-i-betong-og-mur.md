@@ -50,6 +50,6 @@ Til kjøkkenskap, tunge bokhyller og TV-fester holder ikke alltid en vanlig plug
 
 Er hullet blitt for stort eller har sprukket, kan du flytte festet noen centimeter, bruke en tykkere plugg, eller fylle hullet med kjemisk anker eller reparasjonsmørtel og bore på nytt når det har herdet.
 
-Har du mye som skal opp, eller en vegg som ikke vil samarbeide, kan vi ta jobben. Les mer om det vi gjør med [betong og mur](/betong-og-mur/).
+Skal veggen heller bort? Les [må du søke for å rive?](/artikler/ma-du-soke-for-a-rive/) Har du mye som skal opp, eller en vegg som ikke vil samarbeide, kan vi ta jobben. Les mer om det vi gjør med [betong og mur](/betong-og-mur/).
 
 [[kontakt]]
